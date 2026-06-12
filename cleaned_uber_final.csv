@@ -1,0 +1,421 @@
+START_DATE,END_DATE,CATEGORY,START,STOP,MILES,PURPOSE,YEAR,MONTH,MONTH_NAME,DAY,WEEKDAY,HOUR,TRIP_DURATION_MIN,ROUTE
+2016-01-01 21:11:00,2016-01-01 21:17:00,Business,Fort Pierce,Fort Pierce,5.1,Meal/Entertain,2016,1,January,1,Friday,21,6.0,Fort Pierce → Fort Pierce
+2016-01-02 01:25:00,2016-01-02 01:37:00,Business,Fort Pierce,Fort Pierce,5.0,Unknown,2016,1,January,2,Saturday,1,12.0,Fort Pierce → Fort Pierce
+2016-01-02 20:25:00,2016-01-02 20:38:00,Business,Fort Pierce,Fort Pierce,4.8,Errand/Supplies,2016,1,January,2,Saturday,20,13.0,Fort Pierce → Fort Pierce
+2016-01-05 17:31:00,2016-01-05 17:45:00,Business,Fort Pierce,Fort Pierce,4.7,Meeting,2016,1,January,5,Tuesday,17,14.0,Fort Pierce → Fort Pierce
+2016-01-06 14:42:00,2016-01-06 15:49:00,Business,Fort Pierce,West Palm Beach,63.7,Customer Visit,2016,1,January,6,Wednesday,14,67.0,Fort Pierce → West Palm Beach
+2016-01-06 17:15:00,2016-01-06 17:19:00,Business,West Palm Beach,West Palm Beach,4.3,Meal/Entertain,2016,1,January,6,Wednesday,17,4.0,West Palm Beach → West Palm Beach
+2016-01-06 17:30:00,2016-01-06 17:35:00,Business,West Palm Beach,Palm Beach,7.1,Meeting,2016,1,January,6,Wednesday,17,5.0,West Palm Beach → Palm Beach
+2016-01-07 13:27:00,2016-01-07 13:33:00,Business,Cary,Cary,0.8,Meeting,2016,1,January,7,Thursday,13,6.0,Cary → Cary
+2016-01-10 08:05:00,2016-01-10 08:25:00,Business,Cary,Morrisville,8.3,Meeting,2016,1,January,10,Sunday,8,20.0,Cary → Morrisville
+2016-01-10 12:17:00,2016-01-10 12:44:00,Business,Jamaica,New York,16.5,Customer Visit,2016,1,January,10,Sunday,12,27.0,Jamaica → New York
+2016-01-10 15:08:00,2016-01-10 15:51:00,Business,New York,Queens,10.8,Meeting,2016,1,January,10,Sunday,15,43.0,New York → Queens
+2016-01-10 18:18:00,2016-01-10 18:53:00,Business,Elmhurst,New York,7.5,Meeting,2016,1,January,10,Sunday,18,35.0,Elmhurst → New York
+2016-01-10 19:12:00,2016-01-10 19:32:00,Business,Midtown,East Harlem,6.2,Meeting,2016,1,January,10,Sunday,19,20.0,Midtown → East Harlem
+2016-01-11 08:55:00,2016-01-11 09:21:00,Business,East Harlem,NoMad,6.4,Temporary Site,2016,1,January,11,Monday,8,26.0,East Harlem → NoMad
+2016-01-11 11:56:00,2016-01-11 12:03:00,Business,Flatiron District,Midtown,1.6,Errand/Supplies,2016,1,January,11,Monday,11,7.0,Flatiron District → Midtown
+2016-01-11 13:32:00,2016-01-11 13:46:00,Business,Midtown,Midtown East,1.7,Meal/Entertain,2016,1,January,11,Monday,13,14.0,Midtown → Midtown East
+2016-01-11 14:30:00,2016-01-11 14:43:00,Business,Midtown East,Midtown,1.9,Meal/Entertain,2016,1,January,11,Monday,14,13.0,Midtown East → Midtown
+2016-01-12 12:33:00,2016-01-12 12:49:00,Business,Midtown,Hudson Square,1.9,Meal/Entertain,2016,1,January,12,Tuesday,12,16.0,Midtown → Hudson Square
+2016-01-12 12:53:00,2016-01-12 13:09:00,Business,Hudson Square,Lower Manhattan,4.0,Meal/Entertain,2016,1,January,12,Tuesday,12,16.0,Hudson Square → Lower Manhattan
+2016-01-12 14:42:00,2016-01-12 14:56:00,Business,Lower Manhattan,Hudson Square,1.8,Errand/Supplies,2016,1,January,12,Tuesday,14,14.0,Lower Manhattan → Hudson Square
+2016-01-12 15:13:00,2016-01-12 15:28:00,Business,Hudson Square,Hell's Kitchen,2.4,Customer Visit,2016,1,January,12,Tuesday,15,15.0,Hudson Square → Hell's Kitchen
+2016-01-12 15:42:00,2016-01-12 15:54:00,Business,Hell's Kitchen,Midtown,2.0,Errand/Supplies,2016,1,January,12,Tuesday,15,12.0,Hell's Kitchen → Midtown
+2016-01-12 16:02:00,2016-01-12 17:00:00,Business,New York,Queens County,15.1,Meeting,2016,1,January,12,Tuesday,16,58.0,New York → Queens County
+2016-02-01 10:35:00,2016-02-01 11:15:00,Business,Cary,Chapel Hill,19.4,Customer Visit,2016,2,February,1,Monday,10,40.0,Cary → Chapel Hill
+2016-02-01 12:10:00,2016-02-01 12:43:00,Business,Chapel Hill,Cary,23.3,Customer Visit,2016,2,February,1,Monday,12,33.0,Chapel Hill → Cary
+2016-02-01 12:56:00,2016-02-01 13:07:00,Business,Northwoods,Whitebridge,3.9,Meal/Entertain,2016,2,February,1,Monday,12,11.0,Northwoods → Whitebridge
+2016-02-02 13:04:00,2016-02-02 13:23:00,Business,Whitebridge,Williamsburg Manor,8.3,Meeting,2016,2,February,2,Tuesday,13,19.0,Whitebridge → Williamsburg Manor
+2016-02-02 13:51:00,2016-02-02 14:06:00,Business,Cary,Cary,6.0,Errand/Supplies,2016,2,February,2,Tuesday,13,15.0,Cary → Cary
+2016-02-02 14:38:00,2016-02-02 14:42:00,Business,Cary,Cary,1.6,Errand/Supplies,2016,2,February,2,Tuesday,14,4.0,Cary → Cary
+2016-02-04 08:40:00,2016-02-04 09:01:00,Business,Cary,Morrisville,5.2,Errand/Supplies,2016,2,February,4,Thursday,8,21.0,Cary → Morrisville
+2016-02-04 09:37:00,2016-02-04 10:09:00,Business,Morrisville,Cary,9.7,Meal/Entertain,2016,2,February,4,Thursday,9,32.0,Morrisville → Cary
+2016-02-04 10:26:00,2016-02-04 10:32:00,Business,Cary,Cary,1.6,Meal/Entertain,2016,2,February,4,Thursday,10,6.0,Cary → Cary
+2016-02-04 15:59:00,2016-02-04 16:03:00,Business,Cary,Cary,1.1,Meal/Entertain,2016,2,February,4,Thursday,15,4.0,Cary → Cary
+2016-02-04 16:35:00,2016-02-04 16:39:00,Business,Cary,Cary,1.6,Meal/Entertain,2016,2,February,4,Thursday,16,4.0,Cary → Cary
+2016-02-04 18:04:00,2016-02-04 18:31:00,Business,Whitebridge,Macgregor Downs,9.0,Meeting,2016,2,February,4,Thursday,18,27.0,Whitebridge → Macgregor Downs
+2016-02-04 20:36:00,2016-02-04 20:55:00,Business,Cary,Cary,7.7,Meeting,2016,2,February,4,Thursday,20,19.0,Cary → Cary
+2016-02-05 11:47:00,2016-02-05 12:07:00,Business,Cary,Durham,10.4,Meeting,2016,2,February,5,Friday,11,20.0,Cary → Durham
+2016-02-05 13:22:00,2016-02-05 13:41:00,Business,Durham,Cary,10.4,Meeting,2016,2,February,5,Friday,13,19.0,Durham → Cary
+2016-02-06 16:20:00,2016-02-06 16:53:00,Business,Cary,Raleigh,11.4,Between Offices,2016,2,February,6,Saturday,16,33.0,Cary → Raleigh
+2016-02-06 18:57:00,2016-02-06 19:21:00,Business,Raleigh,Cary,9.0,Errand/Supplies,2016,2,February,6,Saturday,18,24.0,Raleigh → Cary
+2016-02-06 19:28:00,2016-02-06 19:37:00,Business,Edgehill Farms,Whitebridge,3.2,Meal/Entertain,2016,2,February,6,Saturday,19,9.0,Edgehill Farms → Whitebridge
+2016-02-07 16:49:00,2016-02-07 17:01:00,Business,Cary,Apex,5.6,Errand/Supplies,2016,2,February,7,Sunday,16,12.0,Cary → Apex
+2016-02-07 18:03:00,2016-02-07 18:17:00,Business,Apex,Cary,5.7,Customer Visit,2016,2,February,7,Sunday,18,14.0,Apex → Cary
+2016-02-07 18:39:00,2016-02-07 18:53:00,Business,Cary,Morrisville,6.1,Temporary Site,2016,2,February,7,Sunday,18,14.0,Cary → Morrisville
+2016-02-07 20:22:00,2016-02-07 20:40:00,Business,Morrisville,Cary,6.1,Meeting,2016,2,February,7,Sunday,20,18.0,Morrisville → Cary
+2016-02-08 12:57:00,2016-02-08 13:08:00,Business,Whitebridge,Edgehill Farms,4.3,Meal/Entertain,2016,2,February,8,Monday,12,11.0,Whitebridge → Edgehill Farms
+2016-02-08 14:00:00,2016-02-08 14:10:00,Business,Edgehill Farms,Whitebridge,2.7,Meal/Entertain,2016,2,February,8,Monday,14,10.0,Edgehill Farms → Whitebridge
+2016-02-09 10:54:00,2016-02-09 11:07:00,Personal,Whitebridge,Northwoods,5.3,Unknown,2016,2,February,9,Tuesday,10,13.0,Whitebridge → Northwoods
+2016-02-09 11:43:00,2016-02-09 11:50:00,Personal,Northwoods,Tanglewood,3.0,Unknown,2016,2,February,9,Tuesday,11,7.0,Northwoods → Tanglewood
+2016-02-09 13:36:00,2016-02-09 13:52:00,Personal,Tanglewood,Preston,5.1,Unknown,2016,2,February,9,Tuesday,13,16.0,Tanglewood → Preston
+2016-02-09 13:58:00,2016-02-09 14:02:00,Personal,Preston,Whitebridge,1.5,Unknown,2016,2,February,9,Tuesday,13,4.0,Preston → Whitebridge
+2016-02-09 18:55:00,2016-02-09 19:11:00,Business,Cary,Morrisville,6.1,Unknown,2016,2,February,9,Tuesday,18,16.0,Cary → Morrisville
+2016-02-09 20:24:00,2016-02-09 20:40:00,Business,Morrisville,Cary,6.1,Meal/Entertain,2016,2,February,9,Tuesday,20,16.0,Morrisville → Cary
+2016-02-11 16:28:00,2016-02-11 17:10:00,Business,Cary,Raleigh,17.3,Meal/Entertain,2016,2,February,11,Thursday,16,42.0,Cary → Raleigh
+2016-02-11 17:49:00,2016-02-11 18:10:00,Business,Eastgate,Walnut Terrace,5.7,Meal/Entertain,2016,2,February,11,Thursday,17,21.0,Eastgate → Walnut Terrace
+2016-02-11 18:24:00,2016-02-11 18:46:00,Business,Raleigh,Morrisville,13.5,Temporary Site,2016,2,February,11,Thursday,18,22.0,Raleigh → Morrisville
+2016-02-11 20:36:00,2016-02-11 20:51:00,Business,Morrisville,Cary,6.1,Temporary Site,2016,2,February,11,Thursday,20,15.0,Morrisville → Cary
+2016-02-12 08:21:00,2016-02-12 08:42:00,Business,Cary,Durham,8.5,Temporary Site,2016,2,February,12,Friday,8,21.0,Cary → Durham
+2016-02-12 10:45:00,2016-02-12 10:52:00,Business,Durham,Morrisville,2.6,Temporary Site,2016,2,February,12,Friday,10,7.0,Durham → Morrisville
+2016-02-12 11:14:00,2016-02-12 11:35:00,Business,Morrisville,Raleigh,17.0,Customer Visit,2016,2,February,12,Friday,11,21.0,Morrisville → Raleigh
+2016-02-12 13:02:00,2016-02-12 13:36:00,Business,Raleigh,Cary,18.0,Meeting,2016,2,February,12,Friday,13,34.0,Raleigh → Cary
+2016-02-12 14:49:00,2016-02-12 15:06:00,Business,Cary,Morrisville,8.4,Meeting,2016,2,February,12,Friday,14,17.0,Cary → Morrisville
+2016-02-12 15:33:00,2016-02-12 16:06:00,Business,Morrisville,Cary,11.5,Customer Visit,2016,2,February,12,Friday,15,33.0,Morrisville → Cary
+2016-03-01 18:47:00,2016-03-01 19:10:00,Business,Whitebridge,Wayne Ridge,8.0,Meal/Entertain,2016,3,March,1,Tuesday,18,23.0,Whitebridge → Wayne Ridge
+2016-03-01 21:27:00,2016-03-01 21:45:00,Business,Wayne Ridge,Whitebridge,8.0,Meeting,2016,3,March,1,Tuesday,21,18.0,Wayne Ridge → Whitebridge
+2016-03-03 09:45:00,2016-03-03 09:52:00,Personal,Whitebridge,Westpark Place,2.2,Unknown,2016,3,March,3,Thursday,9,7.0,Whitebridge → Westpark Place
+2016-03-03 11:04:00,2016-03-03 11:10:00,Business,Westpark Place,Whitebridge,2.3,Errand/Supplies,2016,3,March,3,Thursday,11,6.0,Westpark Place → Whitebridge
+2016-03-03 14:44:00,2016-03-03 14:58:00,Business,Whitebridge,Northwoods,5.2,Meal/Entertain,2016,3,March,3,Thursday,14,14.0,Whitebridge → Northwoods
+2016-03-03 15:27:00,2016-03-03 15:48:00,Business,Cary,Raleigh,7.6,Customer Visit,2016,3,March,3,Thursday,15,21.0,Cary → Raleigh
+2016-03-03 16:02:00,2016-03-03 16:42:00,Business,Raleigh,Cary,17.3,Meeting,2016,3,March,3,Thursday,16,40.0,Raleigh → Cary
+2016-03-04 07:47:00,2016-03-04 08:06:00,Business,Cary,Durham,9.9,Meeting,2016,3,March,4,Friday,7,19.0,Cary → Durham
+2016-03-04 09:46:00,2016-03-04 10:03:00,Business,Durham,Cary,9.9,Customer Visit,2016,3,March,4,Friday,9,17.0,Durham → Cary
+2016-03-04 11:46:00,2016-03-04 12:06:00,Business,Cary,Durham,10.4,Meeting,2016,3,March,4,Friday,11,20.0,Cary → Durham
+2016-03-04 13:03:00,2016-03-04 13:25:00,Business,Durham,Cary,10.9,Meeting,2016,3,March,4,Friday,13,22.0,Durham → Cary
+2016-03-04 13:40:00,2016-03-04 14:09:00,Business,Cary,Raleigh,15.7,Customer Visit,2016,3,March,4,Friday,13,29.0,Cary → Raleigh
+2016-03-04 15:56:00,2016-03-04 16:08:00,Business,Raleigh,Raleigh,4.9,Meal/Entertain,2016,3,March,4,Friday,15,12.0,Raleigh → Raleigh
+2016-03-04 16:16:00,2016-03-04 16:22:00,Business,Fayetteville Street,Depot Historic District,0.8,Errand/Supplies,2016,3,March,4,Friday,16,6.0,Fayetteville Street → Depot Historic District
+2016-03-04 16:43:00,2016-03-04 17:12:00,Business,Raleigh,Cary,13.5,Meeting,2016,3,March,4,Friday,16,29.0,Raleigh → Cary
+2016-03-04 19:02:00,2016-03-04 19:08:00,Business,Cary,Morrisville,1.9,Temporary Site,2016,3,March,4,Friday,19,6.0,Cary → Morrisville
+2016-03-04 19:16:00,2016-03-04 19:25:00,Business,Morrisville,Cary,2.0,Meal/Entertain,2016,3,March,4,Friday,19,9.0,Morrisville → Cary
+2016-03-05 11:44:00,2016-03-05 11:59:00,Business,Cary,Morrisville,6.5,Meal/Entertain,2016,3,March,5,Saturday,11,15.0,Cary → Morrisville
+2016-03-05 12:57:00,2016-03-05 13:12:00,Personal,Weston,Weston,4.2,Unknown,2016,3,March,5,Saturday,12,15.0,Weston → Weston
+2016-03-05 14:08:00,2016-03-05 14:18:00,Personal,Morrisville,Cary,3.5,Unknown,2016,3,March,5,Saturday,14,10.0,Morrisville → Cary
+2016-03-05 14:39:00,2016-03-05 15:01:00,Business,Whitebridge,Wayne Ridge,7.8,Meal/Entertain,2016,3,March,5,Saturday,14,22.0,Whitebridge → Wayne Ridge
+2016-03-05 16:52:00,2016-03-05 17:13:00,Business,Cary,Morrisville,7.8,Meal/Entertain,2016,3,March,5,Saturday,16,21.0,Cary → Morrisville
+2016-03-05 17:23:00,2016-03-05 17:34:00,Business,Morrisville,Cary,3.9,Meal/Entertain,2016,3,March,5,Saturday,17,11.0,Morrisville → Cary
+2016-03-07 09:10:00,2016-03-07 09:20:00,Business,Whitebridge,Edgehill Farms,2.8,Errand/Supplies,2016,3,March,7,Monday,9,10.0,Whitebridge → Edgehill Farms
+2016-03-07 09:23:00,2016-03-07 09:47:00,Business,Cary,Raleigh,12.4,Customer Visit,2016,3,March,7,Monday,9,24.0,Cary → Raleigh
+2016-03-07 12:10:00,2016-03-07 12:26:00,Business,Fayetteville Street,Meredith Townes,5.9,Customer Visit,2016,3,March,7,Monday,12,16.0,Fayetteville Street → Meredith Townes
+2016-03-07 13:57:00,2016-03-07 14:18:00,Business,Meredith Townes,Leesville Hollow,9.4,Meeting,2016,3,March,7,Monday,13,21.0,Meredith Townes → Leesville Hollow
+2016-03-07 15:19:00,2016-03-07 15:45:00,Business,Raleigh,Cary,11.9,Between Offices,2016,3,March,7,Monday,15,26.0,Raleigh → Cary
+2016-03-08 14:38:00,2016-03-08 14:55:00,Business,Whitebridge,Waverly Place,7.2,Between Offices,2016,3,March,8,Tuesday,14,17.0,Whitebridge → Waverly Place
+2016-03-08 15:35:00,2016-03-08 16:00:00,Business,Waverly Place,Whitebridge,7.6,Meal/Entertain,2016,3,March,8,Tuesday,15,25.0,Waverly Place → Whitebridge
+2016-03-08 16:13:00,2016-03-08 16:25:00,Personal,Whitebridge,Whitebridge,1.6,Unknown,2016,3,March,8,Tuesday,16,12.0,Whitebridge → Whitebridge
+2016-03-10 03:36:00,2016-03-10 03:53:00,Business,Cary,Morrisville,8.4,Meeting,2016,3,March,10,Thursday,3,17.0,Cary → Morrisville
+2016-03-10 10:08:00,2016-03-10 10:37:00,Business,East Austin,West University,12.8,Meeting,2016,3,March,10,Thursday,10,29.0,East Austin → West University
+2016-03-10 14:39:00,2016-03-10 14:55:00,Business,West University,South Congress,2.3,Unknown,2016,3,March,10,Thursday,14,16.0,West University → South Congress
+2016-03-10 16:18:00,2016-03-10 16:28:00,Business,South Congress,Arts District,1.6,Unknown,2016,3,March,10,Thursday,16,10.0,South Congress → Arts District
+2016-03-11 09:47:00,2016-03-11 09:59:00,Business,The Drag,Congress Ave District,2.0,Meal/Entertain,2016,3,March,11,Friday,9,12.0,The Drag → Congress Ave District
+2016-03-11 10:29:00,2016-03-11 10:36:00,Business,Congress Ave District,Downtown,0.8,Unknown,2016,3,March,11,Friday,10,7.0,Congress Ave District → Downtown
+2016-03-11 11:57:00,2016-03-11 12:04:00,Business,Downtown,Red River District,1.2,Unknown,2016,3,March,11,Friday,11,7.0,Downtown → Red River District
+2016-03-11 13:43:00,2016-03-11 13:51:00,Business,Red River District,Downtown,1.0,Unknown,2016,3,March,11,Friday,13,8.0,Red River District → Downtown
+2016-03-11 19:21:00,2016-03-11 19:35:00,Business,South Congress,The Drag,2.1,Unknown,2016,3,March,11,Friday,19,14.0,South Congress → The Drag
+2016-03-12 09:13:00,2016-03-12 09:22:00,Business,The Drag,South Congress,2.2,Unknown,2016,3,March,12,Saturday,9,9.0,The Drag → South Congress
+2016-03-12 18:27:00,2016-03-12 18:37:00,Personal,South Congress,The Drag,1.9,Unknown,2016,3,March,12,Saturday,18,10.0,South Congress → The Drag
+2016-04-01 13:43:00,2016-04-01 14:01:00,Business,Kissimmee,Kissimmee,11.0,Meeting,2016,4,April,1,Friday,13,18.0,Kissimmee → Kissimmee
+2016-04-01 14:36:00,2016-04-01 15:24:00,Business,Kissimmee,Orlando,15.5,Customer Visit,2016,4,April,1,Friday,14,48.0,Kissimmee → Orlando
+2016-04-01 16:01:00,2016-04-01 16:49:00,Business,Orlando,Kissimmee,20.3,Meeting,2016,4,April,1,Friday,16,48.0,Orlando → Kissimmee
+2016-04-01 16:52:00,2016-04-01 16:57:00,Personal,Kissimmee,Kissimmee,0.7,Unknown,2016,4,April,1,Friday,16,5.0,Kissimmee → Kissimmee
+2016-04-02 08:48:00,2016-04-02 09:04:00,Personal,Kissimmee,Kissimmee,5.5,Unknown,2016,4,April,2,Saturday,8,16.0,Kissimmee → Kissimmee
+2016-04-02 11:01:00,2016-04-02 11:16:00,Personal,Kissimmee,Kissimmee,5.1,Unknown,2016,4,April,2,Saturday,11,15.0,Kissimmee → Kissimmee
+2016-04-02 12:21:00,2016-04-02 14:47:00,Business,Kissimmee,Daytona Beach,77.3,Customer Visit,2016,4,April,2,Saturday,12,146.0,Kissimmee → Daytona Beach
+2016-04-02 16:57:00,2016-04-02 18:09:00,Business,Daytona Beach,Jacksonville,80.5,Customer Visit,2016,4,April,2,Saturday,16,72.0,Daytona Beach → Jacksonville
+2016-04-02 19:38:00,2016-04-02 22:36:00,Business,Jacksonville,Ridgeland,174.2,Customer Visit,2016,4,April,2,Saturday,19,178.0,Jacksonville → Ridgeland
+2016-04-02 23:11:00,2016-04-03 01:34:00,Business,Ridgeland,Florence,144.0,Meeting,2016,4,April,2,Saturday,23,143.0,Ridgeland → Florence
+2016-04-03 02:00:00,2016-04-03 04:16:00,Business,Florence,Cary,159.3,Meeting,2016,4,April,3,Sunday,2,136.0,Florence → Cary
+2016-04-05 21:39:00,2016-04-05 21:55:00,Business,Whitebridge,Wayne Ridge,7.9,Meal/Entertain,2016,4,April,5,Tuesday,21,16.0,Whitebridge → Wayne Ridge
+2016-04-06 00:19:00,2016-04-06 00:39:00,Business,Wayne Ridge,Whitebridge,8.0,Meal/Entertain,2016,4,April,6,Wednesday,0,20.0,Wayne Ridge → Whitebridge
+2016-04-07 18:20:00,2016-04-07 18:39:00,Business,Cary,Morrisville,6.1,Meal/Entertain,2016,4,April,7,Thursday,18,19.0,Cary → Morrisville
+2016-04-07 19:45:00,2016-04-07 20:00:00,Business,Morrisville,Cary,6.1,Errand/Supplies,2016,4,April,7,Thursday,19,15.0,Morrisville → Cary
+2016-04-08 12:30:00,2016-04-08 12:48:00,Business,Cary,Durham,10.5,Meeting,2016,4,April,8,Friday,12,18.0,Cary → Durham
+2016-04-08 13:34:00,2016-04-08 13:51:00,Business,Durham,Cary,8.7,Meal/Entertain,2016,4,April,8,Friday,13,17.0,Durham → Cary
+2016-04-08 13:55:00,2016-04-08 14:03:00,Business,Westpark Place,Whitebridge,1.8,Errand/Supplies,2016,4,April,8,Friday,13,8.0,Westpark Place → Whitebridge
+2016-04-08 14:43:00,2016-04-08 15:20:00,Business,Cary,Raleigh,19.1,Meeting,2016,4,April,8,Friday,14,37.0,Cary → Raleigh
+2016-04-08 16:05:00,2016-04-08 16:47:00,Business,Raleigh,Cary,18.6,Meeting,2016,4,April,8,Friday,16,42.0,Raleigh → Cary
+2016-04-12 09:15:00,2016-04-12 09:26:00,Business,Whitebridge,Edgehill Farms,2.8,Errand/Supplies,2016,4,April,12,Tuesday,9,11.0,Whitebridge → Edgehill Farms
+2016-04-12 09:34:00,2016-04-12 09:53:00,Business,Cary,Raleigh,8.9,Meeting,2016,4,April,12,Tuesday,9,19.0,Cary → Raleigh
+2016-04-12 10:58:00,2016-04-12 11:18:00,Business,Meredith,Cedar Hill,7.5,Customer Visit,2016,4,April,12,Tuesday,10,20.0,Meredith → Cedar Hill
+2016-04-12 12:22:00,2016-04-12 12:44:00,Business,Raleigh,Morrisville,15.9,Meeting,2016,4,April,12,Tuesday,12,22.0,Raleigh → Morrisville
+2016-04-12 13:42:00,2016-04-12 14:01:00,Business,Morrisville,Cary,6.5,Meal/Entertain,2016,4,April,12,Tuesday,13,19.0,Morrisville → Cary
+2016-05-01 13:45:00,2016-05-01 13:53:00,Business,Whitebridge,Westpark Place,2.1,Meal/Entertain,2016,5,May,1,Sunday,13,8.0,Whitebridge → Westpark Place
+2016-05-01 14:26:00,2016-05-01 14:31:00,Business,Westpark Place,Whitebridge,2.3,Unknown,2016,5,May,1,Sunday,14,5.0,Westpark Place → Whitebridge
+2016-05-01 17:33:00,2016-05-01 17:45:00,Business,Whitebridge,Tanglewood,6.2,Between Offices,2016,5,May,1,Sunday,17,12.0,Whitebridge → Tanglewood
+2016-05-01 17:54:00,2016-05-01 18:10:00,Business,Tanglewood,Parkway,7.5,Meeting,2016,5,May,1,Sunday,17,16.0,Tanglewood → Parkway
+2016-05-01 22:38:00,2016-05-01 22:49:00,Business,Parkway,Whitebridge,3.1,Errand/Supplies,2016,5,May,1,Sunday,22,11.0,Parkway → Whitebridge
+2016-05-02 14:14:00,2016-05-02 14:21:00,Business,Whitebridge,Westpark Place,2.2,Errand/Supplies,2016,5,May,2,Monday,14,7.0,Whitebridge → Westpark Place
+2016-05-02 15:37:00,2016-05-02 15:48:00,Business,Westpark Place,Whitebridge,3.9,Meal/Entertain,2016,5,May,2,Monday,15,11.0,Westpark Place → Whitebridge
+2016-05-03 22:20:00,2016-05-03 22:28:00,Business,Morrisville,Cary,2.5,Meal/Entertain,2016,5,May,3,Tuesday,22,8.0,Morrisville → Cary
+2016-05-04 15:16:00,2016-05-04 15:37:00,Business,Cary,Morrisville,8.7,Meal/Entertain,2016,5,May,4,Wednesday,15,21.0,Cary → Morrisville
+2016-05-04 20:55:00,2016-05-04 21:14:00,Business,Mcvan,Capitol One,14.5,Errand/Supplies,2016,5,May,4,Wednesday,20,19.0,Mcvan → Capitol One
+2016-05-04 21:30:00,2016-05-04 21:36:00,Business,Capitol One,University District,4.5,Meal/Entertain,2016,5,May,4,Wednesday,21,6.0,Capitol One → University District
+2016-05-04 22:19:00,2016-05-04 22:27:00,Business,University District,Capitol One,5.0,Meal/Entertain,2016,5,May,4,Wednesday,22,8.0,University District → Capitol One
+2016-05-05 21:24:00,2016-05-05 21:36:00,Business,Seattle,Redmond,14.2,Meal/Entertain,2016,5,May,5,Thursday,21,12.0,Seattle → Redmond
+2016-05-05 22:34:00,2016-05-05 22:40:00,Business,Redmond,Bellevue,2.9,Errand/Supplies,2016,5,May,5,Thursday,22,6.0,Redmond → Bellevue
+2016-05-05 23:55:00,2016-05-06 00:08:00,Business,Bellevue,Seattle,12.9,Meeting,2016,5,May,5,Thursday,23,13.0,Bellevue → Seattle
+2016-05-06 05:47:00,2016-05-06 06:02:00,Business,Capitol One,Mcvan,14.4,Meeting,2016,5,May,6,Friday,5,15.0,Capitol One → Mcvan
+2016-05-06 16:45:00,2016-05-06 16:59:00,Business,Chapel Hill,Morrisville,17.0,Meeting,2016,5,May,6,Friday,16,14.0,Chapel Hill → Morrisville
+2016-05-06 17:18:00,2016-05-06 17:44:00,Business,Morrisville,Cary,7.9,Customer Visit,2016,5,May,6,Friday,17,26.0,Morrisville → Cary
+2016-05-09 06:08:00,2016-05-09 06:25:00,Business,Cary,Morrisville,8.4,Customer Visit,2016,5,May,9,Monday,6,17.0,Cary → Morrisville
+2016-05-09 14:39:00,2016-05-09 15:06:00,Business,San Francisco,Palo Alto,20.5,Between Offices,2016,5,May,9,Monday,14,27.0,San Francisco → Palo Alto
+2016-05-09 17:58:00,2016-05-09 18:26:00,Business,Palo Alto,Sunnyvale,9.8,Customer Visit,2016,5,May,9,Monday,17,28.0,Palo Alto → Sunnyvale
+2016-05-09 19:35:00,2016-05-09 19:59:00,Business,Sunnyvale,Newark,17.6,Customer Visit,2016,5,May,9,Monday,19,24.0,Sunnyvale → Newark
+2016-05-10 09:03:00,2016-05-10 09:20:00,Business,Newark,Menlo Park,9.3,Customer Visit,2016,5,May,10,Tuesday,9,17.0,Newark → Menlo Park
+2016-05-10 17:19:00,2016-05-10 17:31:00,Business,Menlo Park,Newark,7.9,Customer Visit,2016,5,May,10,Tuesday,17,12.0,Menlo Park → Newark
+2016-05-11 08:35:00,2016-05-11 09:12:00,Business,Newark,San Francisco,25.6,Meeting,2016,5,May,11,Wednesday,8,37.0,Newark → San Francisco
+2016-05-11 21:47:00,2016-05-11 22:04:00,Business,Morrisville,Cary,8.1,Meeting,2016,5,May,11,Wednesday,21,17.0,Morrisville → Cary
+2016-06-01 10:19:00,2016-06-01 10:47:00,Business,Cary,Morrisville,6.7,Customer Visit,2016,6,June,1,Wednesday,10,28.0,Cary → Morrisville
+2016-06-01 13:10:00,2016-06-01 13:39:00,Business,Morrisville,Cary,9.6,Meeting,2016,6,June,1,Wednesday,13,29.0,Morrisville → Cary
+2016-06-03 11:29:00,2016-06-03 11:49:00,Business,Cary,Durham,10.4,Meeting,2016,6,June,3,Friday,11,20.0,Cary → Durham
+2016-06-03 13:08:00,2016-06-03 13:38:00,Business,Durham,Cary,9.9,Meeting,2016,6,June,3,Friday,13,30.0,Durham → Cary
+2016-06-03 15:31:00,2016-06-03 15:54:00,Business,Cary,Morrisville,6.0,Meal/Entertain,2016,6,June,3,Friday,15,23.0,Cary → Morrisville
+2016-06-03 18:14:00,2016-06-03 18:29:00,Business,Townes at Everett Crossing,Chessington,3.3,Errand/Supplies,2016,6,June,3,Friday,18,15.0,Townes at Everett Crossing → Chessington
+2016-06-03 18:41:00,2016-06-03 18:53:00,Business,Morrisville,Cary,3.1,Errand/Supplies,2016,6,June,3,Friday,18,12.0,Morrisville → Cary
+2016-06-03 19:36:00,2016-06-03 19:42:00,Business,Huntington Woods,Weston,1.7,Errand/Supplies,2016,6,June,3,Friday,19,6.0,Huntington Woods → Weston
+2016-06-03 22:47:00,2016-06-03 23:06:00,Business,Morrisville,Cary,4.0,Between Offices,2016,6,June,3,Friday,22,19.0,Morrisville → Cary
+2016-06-05 14:03:00,2016-06-05 14:33:00,Business,Whitebridge,Savon Height,7.8,Customer Visit,2016,6,June,5,Sunday,14,30.0,Whitebridge → Savon Height
+2016-06-05 15:06:00,2016-06-05 15:22:00,Business,Cary,Morrisville,7.8,Customer Visit,2016,6,June,5,Sunday,15,16.0,Cary → Morrisville
+2016-06-05 15:57:00,2016-06-05 16:08:00,Business,Weston,Weston,3.8,Meal/Entertain,2016,6,June,5,Sunday,15,11.0,Weston → Weston
+2016-06-05 18:05:00,2016-06-05 18:14:00,Business,Morrisville,Cary,2.5,Meal/Entertain,2016,6,June,5,Sunday,18,9.0,Morrisville → Cary
+2016-06-05 21:53:00,2016-06-05 22:05:00,Business,Cary,Durham,9.9,Meeting,2016,6,June,5,Sunday,21,12.0,Cary → Durham
+2016-06-05 23:52:00,2016-06-06 00:08:00,Business,Durham,Cary,9.9,Meeting,2016,6,June,5,Sunday,23,16.0,Durham → Cary
+2016-06-06 15:36:00,2016-06-06 15:45:00,Business,Whitebridge,Hazelwood,3.0,Errand/Supplies,2016,6,June,6,Monday,15,9.0,Whitebridge → Hazelwood
+2016-06-06 16:16:00,2016-06-06 16:24:00,Business,Hazelwood,Whitebridge,2.4,Errand/Supplies,2016,6,June,6,Monday,16,8.0,Hazelwood → Whitebridge
+2016-06-06 20:06:00,2016-06-06 20:20:00,Business,Cary,Apex,5.7,Meal/Entertain,2016,6,June,6,Monday,20,14.0,Cary → Apex
+2016-06-06 21:08:00,2016-06-06 21:37:00,Business,Apex,Cary,7.2,Meal/Entertain,2016,6,June,6,Monday,21,29.0,Apex → Cary
+2016-06-06 21:41:00,2016-06-06 22:00:00,Business,Cary,Durham,10.4,Meeting,2016,6,June,6,Monday,21,19.0,Cary → Durham
+2016-06-06 23:34:00,2016-06-06 23:48:00,Business,Durham,Cary,9.9,Meeting,2016,6,June,6,Monday,23,14.0,Durham → Cary
+2016-06-07 21:42:00,2016-06-07 22:00:00,Business,Cary,Durham,10.4,Meeting,2016,6,June,7,Tuesday,21,18.0,Cary → Durham
+2016-06-07 23:41:00,2016-06-08 00:04:00,Business,Durham,Cary,9.9,Meeting,2016,6,June,7,Tuesday,23,23.0,Durham → Cary
+2016-06-08 08:23:00,2016-06-08 08:53:00,Business,Cary,Morrisville,8.7,Meal/Entertain,2016,6,June,8,Wednesday,8,30.0,Cary → Morrisville
+2016-06-08 12:04:00,2016-06-08 13:01:00,Business,Jamaica,New York,22.3,Errand/Supplies,2016,6,June,8,Wednesday,12,57.0,Jamaica → New York
+2016-06-08 13:12:00,2016-06-08 13:29:00,Business,Seaport,Gramercy-Flatiron,3.3,Meal/Entertain,2016,6,June,8,Wednesday,13,17.0,Seaport → Gramercy-Flatiron
+2016-06-08 14:31:00,2016-06-08 14:37:00,Business,Medical Centre,Tudor City,0.7,Errand/Supplies,2016,6,June,8,Wednesday,14,6.0,Medical Centre → Tudor City
+2016-06-08 16:55:00,2016-06-08 17:11:00,Business,Rose Hill,Soho,2.5,Meal/Entertain,2016,6,June,8,Wednesday,16,16.0,Rose Hill → Soho
+2016-06-08 17:16:00,2016-06-08 17:18:00,Business,Soho,Tribeca,0.5,Errand/Supplies,2016,6,June,8,Wednesday,17,2.0,Soho → Tribeca
+2016-06-08 17:59:00,2016-06-08 18:05:00,Business,Tribeca,Financial District,0.9,Errand/Supplies,2016,6,June,8,Wednesday,17,6.0,Tribeca → Financial District
+2016-06-08 20:11:00,2016-06-08 20:25:00,Business,Financial District,Kips Bay,4.8,Errand/Supplies,2016,6,June,8,Wednesday,20,14.0,Financial District → Kips Bay
+2016-06-10 15:19:00,2016-06-10 16:28:00,Business,New York,Jamaica,16.3,Meeting,2016,6,June,10,Friday,15,69.0,New York → Jamaica
+2016-06-10 21:47:00,2016-06-10 22:04:00,Business,Cary,Durham,10.4,Meeting,2016,6,June,10,Friday,21,17.0,Cary → Durham
+2016-06-10 23:53:00,2016-06-11 00:01:00,Business,Durham,Cary,9.9,Meeting,2016,6,June,10,Friday,23,8.0,Durham → Cary
+2016-06-11 17:08:00,2016-06-11 17:16:00,Business,Cary,Morrisville,3.7,Errand/Supplies,2016,6,June,11,Saturday,17,8.0,Cary → Morrisville
+2016-06-11 17:34:00,2016-06-11 17:39:00,Business,Morrisville,Cary,4.6,Meal/Entertain,2016,6,June,11,Saturday,17,5.0,Morrisville → Cary
+2016-06-11 17:50:00,2016-06-11 17:56:00,Business,Westpark Place,Whitebridge,1.7,Unknown,2016,6,June,11,Saturday,17,6.0,Westpark Place → Whitebridge
+2016-06-11 21:45:00,2016-06-11 22:04:00,Business,Cary,Durham,10.4,Meeting,2016,6,June,11,Saturday,21,19.0,Cary → Durham
+2016-06-11 23:39:00,2016-06-12 00:05:00,Business,Durham,Cary,9.9,Meeting,2016,6,June,11,Saturday,23,26.0,Durham → Cary
+2016-06-12 19:53:00,2016-06-12 19:56:00,Business,Cary,Morrisville,2.5,Meal/Entertain,2016,6,June,12,Sunday,19,3.0,Cary → Morrisville
+2016-06-12 20:05:00,2016-06-12 20:16:00,Business,Morrisville,Cary,4.3,Errand/Supplies,2016,6,June,12,Sunday,20,11.0,Morrisville → Cary
+2016-06-12 21:58:00,2016-06-12 22:19:00,Business,Parkway,Whitebridge,2.8,Errand/Supplies,2016,6,June,12,Sunday,21,21.0,Parkway → Whitebridge
+2016-07-01 00:00:00,2016-07-01 00:25:00,Business,Durham,Cary,9.9,Meeting,2016,7,July,1,Friday,0,25.0,Durham → Cary
+2016-07-01 09:34:00,2016-07-01 09:57:00,Business,Cary,Raleigh,13.3,Meeting,2016,7,July,1,Friday,9,23.0,Cary → Raleigh
+2016-07-01 12:36:00,2016-07-01 13:00:00,Business,Raleigh,Cary,11.3,Meeting,2016,7,July,1,Friday,12,24.0,Raleigh → Cary
+2016-07-01 20:06:00,2016-07-01 20:24:00,Business,Cary,Durham,10.5,Meeting,2016,7,July,1,Friday,20,18.0,Cary → Durham
+2016-07-01 23:48:00,2016-07-02 00:09:00,Business,Durham,Cary,9.9,Meeting,2016,7,July,1,Friday,23,21.0,Durham → Cary
+2016-07-02 20:18:00,2016-07-02 20:36:00,Business,Cary,Durham,10.1,Meeting,2016,7,July,2,Saturday,20,18.0,Cary → Durham
+2016-07-02 23:48:00,2016-07-03 00:12:00,Business,Durham,Cary,9.9,Meeting,2016,7,July,2,Saturday,23,24.0,Durham → Cary
+2016-07-03 00:28:00,2016-07-03 00:38:00,Business,Cary,Morrisville,3.1,Errand/Supplies,2016,7,July,3,Sunday,0,10.0,Cary → Morrisville
+2016-07-03 03:02:00,2016-07-03 03:08:00,Business,Morrisville,Cary,3.1,Errand/Supplies,2016,7,July,3,Sunday,3,6.0,Morrisville → Cary
+2016-07-03 20:00:00,2016-07-03 20:18:00,Business,Cary,Durham,9.9,Meeting,2016,7,July,3,Sunday,20,18.0,Cary → Durham
+2016-07-04 00:32:00,2016-07-04 00:47:00,Business,Durham,Cary,9.9,Meeting,2016,7,July,4,Monday,0,15.0,Durham → Cary
+2016-07-04 17:31:00,2016-07-04 17:49:00,Business,Whitebridge,Summerwinds,8.8,Meeting,2016,7,July,4,Monday,17,18.0,Whitebridge → Summerwinds
+2016-07-04 18:23:00,2016-07-04 18:49:00,Business,Summerwinds,Whitebridge,8.7,Temporary Site,2016,7,July,4,Monday,18,26.0,Summerwinds → Whitebridge
+2016-07-04 20:00:00,2016-07-04 20:17:00,Business,Cary,Durham,11.8,Meeting,2016,7,July,4,Monday,20,17.0,Cary → Durham
+2016-07-05 00:00:00,2016-07-05 00:05:00,Business,Parkwood,Parkwood,1.2,Errand/Supplies,2016,7,July,5,Tuesday,0,5.0,Parkwood → Parkwood
+2016-07-05 00:08:00,2016-07-05 00:28:00,Business,Durham,Cary,9.9,Meeting,2016,7,July,5,Tuesday,0,20.0,Durham → Cary
+2016-07-05 16:48:00,2016-07-05 16:52:00,Business,Whitebridge,Whitebridge,0.6,Errand/Supplies,2016,7,July,5,Tuesday,16,4.0,Whitebridge → Whitebridge
+2016-07-05 20:06:00,2016-07-05 20:26:00,Business,Cary,Durham,9.9,Unknown,2016,7,July,5,Tuesday,20,20.0,Cary → Durham
+2016-07-05 22:41:00,2016-07-05 23:02:00,Business,Durham,Morrisville,8.6,Unknown,2016,7,July,5,Tuesday,22,21.0,Durham → Morrisville
+2016-07-06 00:33:00,2016-07-06 00:53:00,Business,Morrisville,Cary,6.3,Meal/Entertain,2016,7,July,6,Wednesday,0,20.0,Morrisville → Cary
+2016-07-06 09:06:00,2016-07-06 09:25:00,Business,Cary,Durham,9.9,Meeting,2016,7,July,6,Wednesday,9,19.0,Cary → Durham
+2016-07-06 12:48:00,2016-07-06 13:08:00,Business,Durham,Cary,9.9,Unknown,2016,7,July,6,Wednesday,12,20.0,Durham → Cary
+2016-07-06 20:04:00,2016-07-06 20:14:00,Business,Cary,Morrisville,3.3,Meal/Entertain,2016,7,July,6,Wednesday,20,10.0,Cary → Morrisville
+2016-07-06 23:46:00,2016-07-06 23:59:00,Business,Morrisville,Cary,3.1,Customer Visit,2016,7,July,6,Wednesday,23,13.0,Morrisville → Cary
+2016-07-07 08:22:00,2016-07-07 08:50:00,Business,Cary,Morrisville,7.9,Temporary Site,2016,7,July,7,Thursday,8,28.0,Cary → Morrisville
+2016-07-07 10:27:00,2016-07-07 10:33:00,Business,Morrisville,Cary,8.9,Unknown,2016,7,July,7,Thursday,10,6.0,Morrisville → Cary
+2016-07-07 12:59:00,2016-07-07 13:35:00,Business,Kenner,New Orleans,12.8,Unknown,2016,7,July,7,Thursday,12,36.0,Kenner → New Orleans
+2016-07-08 09:50:00,2016-07-08 10:13:00,Business,CBD,Pontchartrain Beach,7.7,Unknown,2016,7,July,8,Friday,9,23.0,CBD → Pontchartrain Beach
+2016-07-08 10:51:00,2016-07-08 11:12:00,Business,Pontchartrain Beach,CBD,7.0,Unknown,2016,7,July,8,Friday,10,21.0,Pontchartrain Beach → CBD
+2016-07-08 13:48:00,2016-07-08 14:11:00,Business,New Orleans,Metairie,12.5,Unknown,2016,7,July,8,Friday,13,23.0,New Orleans → Metairie
+2016-07-08 17:11:00,2016-07-08 17:30:00,Business,Kenner,New Orleans,13.2,Unknown,2016,7,July,8,Friday,17,19.0,Kenner → New Orleans
+2016-07-09 09:03:00,2016-07-09 09:46:00,Business,New Orleans,Kenner,13.0,Unknown,2016,7,July,9,Saturday,9,43.0,New Orleans → Kenner
+2016-07-09 09:52:00,2016-07-09 10:06:00,Business,Kenner,Metairie,4.9,Unknown,2016,7,July,9,Saturday,9,14.0,Kenner → Metairie
+2016-07-09 10:15:00,2016-07-09 10:33:00,Business,Metairie,New Orleans,8.5,Unknown,2016,7,July,9,Saturday,10,18.0,Metairie → New Orleans
+2016-07-10 14:10:00,2016-07-10 14:17:00,Business,CBD,St Thomas,1.3,Unknown,2016,7,July,10,Sunday,14,7.0,CBD → St Thomas
+2016-07-10 16:04:00,2016-07-10 16:15:00,Business,St Thomas,CBD,1.8,Unknown,2016,7,July,10,Sunday,16,11.0,St Thomas → CBD
+2016-07-10 18:05:00,2016-07-10 18:21:00,Business,New Orleans,Kenner,13.6,Unknown,2016,7,July,10,Sunday,18,16.0,New Orleans → Kenner
+2016-07-10 19:51:00,2016-07-10 20:08:00,Business,Kenner,New Orleans,13.4,Unknown,2016,7,July,10,Sunday,19,17.0,Kenner → New Orleans
+2016-07-12 16:10:00,2016-07-12 16:45:00,Business,New Orleans,Kenner,12.3,Unknown,2016,7,July,12,Tuesday,16,35.0,New Orleans → Kenner
+2016-07-12 19:21:00,2016-07-12 19:26:00,Personal,Kenner,Kenner,1.4,Unknown,2016,7,July,12,Tuesday,19,5.0,Kenner → Kenner
+2016-08-01 12:47:00,2016-08-01 13:04:00,Business,Whitebridge,Arlington Park at Amberly,6.2,Unknown,2016,8,August,1,Monday,12,17.0,Whitebridge → Arlington Park at Amberly
+2016-08-01 13:08:00,2016-08-01 13:19:00,Business,Arlington Park at Amberly,Lexington Park at Amberly,1.3,Unknown,2016,8,August,1,Monday,13,11.0,Arlington Park at Amberly → Lexington Park at Amberly
+2016-08-01 13:28:00,2016-08-01 13:46:00,Business,Lexington Park at Amberly,Westpark Place,1.9,Unknown,2016,8,August,1,Monday,13,18.0,Lexington Park at Amberly → Westpark Place
+2016-08-01 13:52:00,2016-08-01 14:14:00,Business,Cary,Apex,6.9,Unknown,2016,8,August,1,Monday,13,22.0,Cary → Apex
+2016-08-01 15:40:00,2016-08-01 15:47:00,Business,Apex,Cary,4.6,Unknown,2016,8,August,1,Monday,15,7.0,Apex → Cary
+2016-08-01 16:18:00,2016-08-01 16:25:00,Business,Whitebridge,Edgehill Farms,2.8,Unknown,2016,8,August,1,Monday,16,7.0,Whitebridge → Edgehill Farms
+2016-08-01 16:29:00,2016-08-01 16:59:00,Business,Cary,Morrisville,9.1,Unknown,2016,8,August,1,Monday,16,30.0,Cary → Morrisville
+2016-08-01 17:23:00,2016-08-01 17:55:00,Business,Morrisville,Cary,8.1,Unknown,2016,8,August,1,Monday,17,32.0,Morrisville → Cary
+2016-08-02 08:11:00,2016-08-02 08:32:00,Business,Cary,Morrisville,8.4,Meeting,2016,8,August,2,Tuesday,8,21.0,Cary → Morrisville
+2016-08-02 11:51:00,2016-08-02 12:15:00,Business,Arlington,Washington,4.9,Unknown,2016,8,August,2,Tuesday,11,24.0,Arlington → Washington
+2016-08-02 19:15:00,2016-08-02 19:23:00,Business,Kalorama Triangle,K Street,1.0,Unknown,2016,8,August,2,Tuesday,19,8.0,Kalorama Triangle → K Street
+2016-08-02 21:23:00,2016-08-02 21:29:00,Business,K Street,Kalorama Triangle,1.0,Unknown,2016,8,August,2,Tuesday,21,6.0,K Street → Kalorama Triangle
+2016-08-03 12:46:00,2016-08-03 13:00:00,Business,West End,Northwest Rectangle,2.0,Unknown,2016,8,August,3,Wednesday,12,14.0,West End → Northwest Rectangle
+2016-08-03 14:59:00,2016-08-03 15:03:00,Business,K Street,Kalorama Triangle,1.1,Unknown,2016,8,August,3,Wednesday,14,4.0,K Street → Kalorama Triangle
+2016-08-03 16:00:00,2016-08-03 16:04:00,Business,Kalorama Triangle,Downtown,1.5,Unknown,2016,8,August,3,Wednesday,16,4.0,Kalorama Triangle → Downtown
+2016-08-05 17:23:00,2016-08-05 17:30:00,Business,Connecticut Avenue,Kalorama Triangle,1.3,Unknown,2016,8,August,5,Friday,17,7.0,Connecticut Avenue → Kalorama Triangle
+2016-08-05 18:17:00,2016-08-05 18:21:00,Business,Kalorama Triangle,Columbia Heights,1.8,Unknown,2016,8,August,5,Friday,18,4.0,Kalorama Triangle → Columbia Heights
+2016-08-05 19:17:00,2016-08-05 19:27:00,Business,Columbia Heights,Kalorama Triangle,1.5,Unknown,2016,8,August,5,Friday,19,10.0,Columbia Heights → Kalorama Triangle
+2016-08-06 06:40:00,2016-08-06 06:58:00,Business,Washington,Arlington,6.6,Unknown,2016,8,August,6,Saturday,6,18.0,Washington → Arlington
+2016-08-06 09:31:00,2016-08-06 09:53:00,Business,Morrisville,Cary,8.0,Unknown,2016,8,August,6,Saturday,9,22.0,Morrisville → Cary
+2016-08-07 17:14:00,2016-08-07 17:23:00,Business,Whitebridge,Edgehill Farms,2.7,Unknown,2016,8,August,7,Sunday,17,9.0,Whitebridge → Edgehill Farms
+2016-08-07 17:28:00,2016-08-07 17:43:00,Business,Edgehill Farms,Whitebridge,2.7,Customer Visit,2016,8,August,7,Sunday,17,15.0,Edgehill Farms → Whitebridge
+2016-08-07 18:17:00,2016-08-07 18:23:00,Business,Cary,Morrisville,2.5,Unknown,2016,8,August,7,Sunday,18,6.0,Cary → Morrisville
+2016-08-07 20:15:00,2016-08-07 20:23:00,Business,Morrisville,Cary,2.5,Meal/Entertain,2016,8,August,7,Sunday,20,8.0,Morrisville → Cary
+2016-08-08 16:17:00,2016-08-08 16:31:00,Business,Whitebridge,Farmington Woods,5.2,Unknown,2016,8,August,8,Monday,16,14.0,Whitebridge → Farmington Woods
+2016-08-08 16:37:00,2016-08-08 16:50:00,Business,Farmington Woods,Edgehill Farms,4.0,Unknown,2016,8,August,8,Monday,16,13.0,Farmington Woods → Edgehill Farms
+2016-08-08 17:02:00,2016-08-08 17:13:00,Business,Edgehill Farms,Whitebridge,2.7,Customer Visit,2016,8,August,8,Monday,17,11.0,Edgehill Farms → Whitebridge
+2016-08-08 21:50:00,2016-08-08 22:15:00,Business,Cary,Morrisville,4.8,Unknown,2016,8,August,8,Monday,21,25.0,Cary → Morrisville
+2016-08-08 23:28:00,2016-08-08 23:37:00,Business,Morrisville,Cary,3.2,Customer Visit,2016,8,August,8,Monday,23,9.0,Morrisville → Cary
+2016-08-09 14:20:00,2016-08-09 14:38:00,Business,Whitebridge,Waverly Place,6.9,Unknown,2016,8,August,9,Tuesday,14,18.0,Whitebridge → Waverly Place
+2016-08-09 15:15:00,2016-08-09 15:36:00,Business,Cary,Raleigh,14.9,Unknown,2016,8,August,9,Tuesday,15,21.0,Cary → Raleigh
+2016-08-09 16:04:00,2016-08-09 16:37:00,Business,Raleigh,Cary,17.4,Unknown,2016,8,August,9,Tuesday,16,33.0,Raleigh → Cary
+2016-08-10 16:56:00,2016-08-10 17:24:00,Business,Cary,Durham,12.9,Unknown,2016,8,August,10,Wednesday,16,28.0,Cary → Durham
+2016-08-10 17:53:00,2016-08-10 18:28:00,Business,Durham,Apex,15.3,Unknown,2016,8,August,10,Wednesday,17,35.0,Durham → Apex
+2016-08-10 18:49:00,2016-08-10 18:50:00,Business,Apex,Apex,1.0,Unknown,2016,8,August,10,Wednesday,18,1.0,Apex → Apex
+2016-08-10 19:47:00,2016-08-10 20:02:00,Business,Apex,Cary,6.0,Unknown,2016,8,August,10,Wednesday,19,15.0,Apex → Cary
+2016-08-11 12:53:00,2016-08-11 13:00:00,Business,Whitebridge,Heritage Pines,2.2,Unknown,2016,8,August,11,Thursday,12,7.0,Whitebridge → Heritage Pines
+2016-08-11 13:14:00,2016-08-11 13:28:00,Business,Heritage Pines,Edgehill Farms,4.4,Unknown,2016,8,August,11,Thursday,13,14.0,Heritage Pines → Edgehill Farms
+2016-08-11 13:32:00,2016-08-11 13:42:00,Business,Edgehill Farms,Whitebridge,2.8,Unknown,2016,8,August,11,Thursday,13,10.0,Edgehill Farms → Whitebridge
+2016-08-11 18:37:00,2016-08-11 19:29:00,Business,Cary,Wake Forest,31.7,Unknown,2016,8,August,11,Thursday,18,52.0,Cary → Wake Forest
+2016-08-11 20:59:00,2016-08-11 21:44:00,Business,Wake Forest,Cary,31.9,Unknown,2016,8,August,11,Thursday,20,45.0,Wake Forest → Cary
+2016-08-12 18:49:00,2016-08-12 18:52:00,Business,Whitebridge,Westpark Place,1.9,Unknown,2016,8,August,12,Friday,18,3.0,Whitebridge → Westpark Place
+2016-08-12 18:56:00,2016-08-12 19:05:00,Business,Westpark Place,Whitebridge,1.8,Unknown,2016,8,August,12,Friday,18,9.0,Westpark Place → Whitebridge
+2016-09-01 11:51:00,2016-09-01 12:24:00,Business,Unknown Location,Islamabad,13.0,Unknown,2016,9,September,1,Thursday,11,33.0,Unknown Location → Islamabad
+2016-09-01 17:21:00,2016-09-01 17:36:00,Business,Islamabad,Unknown Location,10.6,Unknown,2016,9,September,1,Thursday,17,15.0,Islamabad → Unknown Location
+2016-09-01 18:49:00,2016-09-01 19:08:00,Business,Unknown Location,Unknown Location,2.2,Unknown,2016,9,September,1,Thursday,18,19.0,Unknown Location → Unknown Location
+2016-09-02 11:37:00,2016-09-02 12:24:00,Business,Unknown Location,Islamabad,9.2,Unknown,2016,9,September,2,Friday,11,47.0,Unknown Location → Islamabad
+2016-09-02 18:56:00,2016-09-02 19:37:00,Business,Unknown Location,Unknown Location,12.9,Unknown,2016,9,September,2,Friday,18,41.0,Unknown Location → Unknown Location
+2016-09-05 10:25:00,2016-09-05 10:44:00,Business,Unknown Location,R?walpindi,17.2,Unknown,2016,9,September,5,Monday,10,19.0,Unknown Location → R?walpindi
+2016-09-06 17:49:00,2016-09-06 17:49:00,Business,Unknown Location,Unknown Location,69.1,Unknown,2016,9,September,6,Tuesday,17,0.0,Unknown Location → Unknown Location
+2016-09-10 10:28:00,2016-09-10 10:45:00,Business,Unknown Location,Unknown Location,2.8,Unknown,2016,9,September,10,Saturday,10,17.0,Unknown Location → Unknown Location
+2016-09-11 09:51:00,2016-09-11 09:55:00,Business,Unknown Location,Unknown Location,8.6,Unknown,2016,9,September,11,Sunday,9,4.0,Unknown Location → Unknown Location
+2016-09-11 21:40:00,2016-09-11 21:42:00,Business,Unknown Location,Unknown Location,9.8,Unknown,2016,9,September,11,Sunday,21,2.0,Unknown Location → Unknown Location
+2016-09-12 08:07:00,2016-09-12 08:12:00,Business,Unknown Location,Unknown Location,3.6,Unknown,2016,9,September,12,Monday,8,5.0,Unknown Location → Unknown Location
+2016-09-12 11:15:00,2016-09-12 11:24:00,Business,Unknown Location,Unknown Location,1.7,Unknown,2016,9,September,12,Monday,11,9.0,Unknown Location → Unknown Location
+2016-09-12 13:04:00,2016-09-12 13:44:00,Business,Unknown Location,Unknown Location,11.5,Unknown,2016,9,September,12,Monday,13,40.0,Unknown Location → Unknown Location
+2016-10-03 17:09:00,2016-10-03 17:12:00,Business,Unknown Location,Islamabad,10.5,Unknown,2016,10,October,3,Monday,17,3.0,Unknown Location → Islamabad
+2016-10-03 18:17:00,2016-10-03 18:34:00,Business,Islamabad,Islamabad,2.8,Unknown,2016,10,October,3,Monday,18,17.0,Islamabad → Islamabad
+2016-10-03 18:51:00,2016-10-03 19:01:00,Business,Islamabad,Islamabad,1.6,Unknown,2016,10,October,3,Monday,18,10.0,Islamabad → Islamabad
+2016-10-03 22:04:00,2016-10-03 22:33:00,Business,Islamabad,Unknown Location,12.7,Unknown,2016,10,October,3,Monday,22,29.0,Islamabad → Unknown Location
+2016-10-04 09:50:00,2016-10-04 10:52:00,Business,Unknown Location,Unknown Location,28.6,Unknown,2016,10,October,4,Tuesday,9,62.0,Unknown Location → Unknown Location
+2016-10-04 12:17:00,2016-10-04 12:18:00,Business,Unknown Location,Unknown Location,15.1,Unknown,2016,10,October,4,Tuesday,12,1.0,Unknown Location → Unknown Location
+2016-10-06 08:49:00,2016-10-06 11:36:00,Business,Unknown Location,R?walpindi,17.9,Unknown,2016,10,October,6,Thursday,8,167.0,Unknown Location → R?walpindi
+2016-10-06 17:23:00,2016-10-06 17:40:00,Business,R?walpindi,Unknown Location,112.6,Unknown,2016,10,October,6,Thursday,17,17.0,R?walpindi → Unknown Location
+2016-10-06 18:37:00,2016-10-06 18:39:00,Business,Unknown Location,Unknown Location,18.4,Unknown,2016,10,October,6,Thursday,18,2.0,Unknown Location → Unknown Location
+2016-10-06 19:46:00,2016-10-06 20:26:00,Business,Unknown Location,Unknown Location,13.8,Unknown,2016,10,October,6,Thursday,19,40.0,Unknown Location → Unknown Location
+2016-10-07 10:56:00,2016-10-07 10:59:00,Business,Unknown Location,Lahore,33.2,Unknown,2016,10,October,7,Friday,10,3.0,Unknown Location → Lahore
+2016-10-07 11:27:00,2016-10-07 11:50:00,Business,Lahore,Lahore,2.6,Unknown,2016,10,October,7,Friday,11,23.0,Lahore → Lahore
+2016-10-07 13:52:00,2016-10-07 14:08:00,Business,Lahore,Unknown Location,5.8,Unknown,2016,10,October,7,Friday,13,16.0,Lahore → Unknown Location
+2016-10-07 14:29:00,2016-10-07 15:11:00,Business,Unknown Location,Lahore,8.3,Unknown,2016,10,October,7,Friday,14,42.0,Unknown Location → Lahore
+2016-10-07 15:47:00,2016-10-07 16:02:00,Business,Lahore,Lahore,2.4,Unknown,2016,10,October,7,Friday,15,15.0,Lahore → Lahore
+2016-10-07 18:08:00,2016-10-07 18:27:00,Business,Lahore,Lahore,3.1,Unknown,2016,10,October,7,Friday,18,19.0,Lahore → Lahore
+2016-10-07 18:33:00,2016-10-07 19:01:00,Business,Lahore,Lahore,6.1,Unknown,2016,10,October,7,Friday,18,28.0,Lahore → Lahore
+2016-10-08 15:03:00,2016-10-08 15:03:00,Business,Karachi,Karachi,3.6,Unknown,2016,10,October,8,Saturday,15,0.0,Karachi → Karachi
+2016-10-08 18:15:00,2016-10-08 18:18:00,Business,Karachi,Unknown Location,8.0,Unknown,2016,10,October,8,Saturday,18,3.0,Karachi → Unknown Location
+2016-10-09 14:04:00,2016-10-09 14:23:00,Business,Unknown Location,Unknown Location,7.7,Temporary Site,2016,10,October,9,Sunday,14,19.0,Unknown Location → Unknown Location
+2016-10-10 17:22:00,2016-10-10 17:28:00,Business,Islamabad,Islamabad,1.7,Unknown,2016,10,October,10,Monday,17,6.0,Islamabad → Islamabad
+2016-10-10 17:33:00,2016-10-10 18:13:00,Business,Islamabad,Unknown Location,9.5,Unknown,2016,10,October,10,Monday,17,40.0,Islamabad → Unknown Location
+2016-10-11 01:27:00,2016-10-11 02:08:00,Business,Unknown Location,R?walpindi,17.1,Meeting,2016,10,October,11,Tuesday,1,41.0,Unknown Location → R?walpindi
+2016-10-12 19:18:00,2016-10-12 19:21:00,Business,R?walpindi,Unknown Location,18.4,Unknown,2016,10,October,12,Wednesday,19,3.0,R?walpindi → Unknown Location
+2016-11-01 11:50:00,2016-11-01 12:27:00,Business,Cary,Durham,16.5,Unknown,2016,11,November,1,Tuesday,11,37.0,Cary → Durham
+2016-11-01 16:29:00,2016-11-01 17:02:00,Business,Durham,Cary,12.8,Unknown,2016,11,November,1,Tuesday,16,33.0,Durham → Cary
+2016-11-01 17:35:00,2016-11-01 17:42:00,Business,Whitebridge,Whitebridge,1.2,Unknown,2016,11,November,1,Tuesday,17,7.0,Whitebridge → Whitebridge
+2016-11-01 19:14:00,2016-11-01 19:20:00,Business,Whitebridge,Whitebridge,1.0,Unknown,2016,11,November,1,Tuesday,19,6.0,Whitebridge → Whitebridge
+2016-11-01 19:59:00,2016-11-01 20:12:00,Business,Whitebridge,Whitebridge,4.1,Unknown,2016,11,November,1,Tuesday,19,13.0,Whitebridge → Whitebridge
+2016-11-01 20:41:00,2016-11-01 20:55:00,Business,Whitebridge,Whitebridge,4.2,Meal/Entertain,2016,11,November,1,Tuesday,20,14.0,Whitebridge → Whitebridge
+2016-11-02 15:10:00,2016-11-02 15:18:00,Business,Whitebridge,Westpark Place,1.4,Unknown,2016,11,November,2,Wednesday,15,8.0,Whitebridge → Westpark Place
+2016-11-02 15:45:00,2016-11-02 15:52:00,Business,Westpark Place,Whitebridge,1.8,Unknown,2016,11,November,2,Wednesday,15,7.0,Westpark Place → Whitebridge
+2016-11-02 16:46:00,2016-11-02 17:11:00,Business,Cary,Morrisville,8.5,Meeting,2016,11,November,2,Wednesday,16,25.0,Cary → Morrisville
+2016-11-02 17:34:00,2016-11-02 17:49:00,Business,Morrisville,Morrisville,5.0,Unknown,2016,11,November,2,Wednesday,17,15.0,Morrisville → Morrisville
+2016-11-02 17:53:00,2016-11-02 18:00:00,Business,Morrisville,Cary,3.8,Unknown,2016,11,November,2,Wednesday,17,7.0,Morrisville → Cary
+2016-11-03 11:28:00,2016-11-03 11:34:00,Business,Whitebridge,Hazelwood,2.5,Unknown,2016,11,November,3,Thursday,11,6.0,Whitebridge → Hazelwood
+2016-11-03 12:43:00,2016-11-03 12:49:00,Business,Hazelwood,Whitebridge,2.4,Unknown,2016,11,November,3,Thursday,12,6.0,Hazelwood → Whitebridge
+2016-11-03 13:42:00,2016-11-03 13:47:00,Business,Whitebridge,Westpark Place,1.4,Unknown,2016,11,November,3,Thursday,13,5.0,Whitebridge → Westpark Place
+2016-11-03 14:13:00,2016-11-03 14:26:00,Business,Westpark Place,Whitebridge,1.8,Unknown,2016,11,November,3,Thursday,14,13.0,Westpark Place → Whitebridge
+2016-11-03 18:51:00,2016-11-03 19:08:00,Business,Cary,Morrisville,3.1,Meal/Entertain,2016,11,November,3,Thursday,18,17.0,Cary → Morrisville
+2016-11-03 22:46:00,2016-11-03 22:58:00,Business,Morrisville,Cary,3.1,Customer Visit,2016,11,November,3,Thursday,22,12.0,Morrisville → Cary
+2016-11-04 10:02:00,2016-11-04 10:18:00,Business,Cary,Morrisville,7.9,Temporary Site,2016,11,November,4,Friday,10,16.0,Cary → Morrisville
+2016-11-04 18:14:00,2016-11-04 18:21:00,Business,San Jose,Santa Clara,3.8,Unknown,2016,11,November,4,Friday,18,7.0,San Jose → Santa Clara
+2016-11-04 21:04:00,2016-11-04 21:20:00,Business,Agnew,Cory,4.3,Unknown,2016,11,November,4,Friday,21,16.0,Agnew → Cory
+2016-11-04 22:12:00,2016-11-04 22:25:00,Business,Cory,Agnew,3.9,Unknown,2016,11,November,4,Friday,22,13.0,Cory → Agnew
+2016-11-05 08:34:00,2016-11-05 08:43:00,Business,Agnew,Renaissance,2.2,Unknown,2016,11,November,5,Saturday,8,9.0,Agnew → Renaissance
+2016-11-05 17:29:00,2016-11-05 17:40:00,Business,Renaissance,Agnew,2.8,Unknown,2016,11,November,5,Saturday,17,11.0,Renaissance → Agnew
+2016-11-05 19:20:00,2016-11-05 19:28:00,Business,Agnew,Agnew,2.2,Unknown,2016,11,November,5,Saturday,19,8.0,Agnew → Agnew
+2016-11-06 10:50:00,2016-11-06 11:04:00,Business,Agnew,Renaissance,2.4,Unknown,2016,11,November,6,Sunday,10,14.0,Agnew → Renaissance
+2016-11-06 16:05:00,2016-11-06 16:22:00,Business,Renaissance,Agnew,2.8,Meeting,2016,11,November,6,Sunday,16,17.0,Renaissance → Agnew
+2016-11-06 16:27:00,2016-11-06 17:28:00,Business,Santa Clara,Berkeley,43.9,Customer Visit,2016,11,November,6,Sunday,16,61.0,Santa Clara → Berkeley
+2016-11-06 19:04:00,2016-11-06 19:12:00,Business,Downtown,West Berkeley,1.8,Unknown,2016,11,November,6,Sunday,19,8.0,Downtown → West Berkeley
+2016-11-06 20:06:00,2016-11-06 20:21:00,Business,West Berkeley,Central,3.3,Unknown,2016,11,November,6,Sunday,20,15.0,West Berkeley → Central
+2016-11-07 12:28:00,2016-11-07 12:57:00,Business,Berkeley,San Francisco,11.8,Between Offices,2016,11,November,7,Monday,12,29.0,Berkeley → San Francisco
+2016-11-07 19:17:00,2016-11-07 19:57:00,Business,San Francisco,Berkeley,13.2,Between Offices,2016,11,November,7,Monday,19,40.0,San Francisco → Berkeley
+2016-11-08 10:29:00,2016-11-08 10:57:00,Business,Berkeley,San Francisco,12.2,Between Offices,2016,11,November,8,Tuesday,10,28.0,Berkeley → San Francisco
+2016-11-08 12:16:00,2016-11-08 12:49:00,Business,San Francisco,Berkeley,11.3,Meeting,2016,11,November,8,Tuesday,12,33.0,San Francisco → Berkeley
+2016-11-08 13:41:00,2016-11-08 14:01:00,Business,Berkeley,Emeryville,3.6,Unknown,2016,11,November,8,Tuesday,13,20.0,Berkeley → Emeryville
+2016-11-08 16:21:00,2016-11-08 16:34:00,Business,Emeryville,Berkeley,3.0,Unknown,2016,11,November,8,Tuesday,16,13.0,Emeryville → Berkeley
+2016-11-09 13:08:00,2016-11-09 13:41:00,Business,Berkeley,San Francisco,11.4,Unknown,2016,11,November,9,Wednesday,13,33.0,Berkeley → San Francisco
+2016-11-09 15:58:00,2016-11-09 16:04:00,Business,NOMA,Downtown,0.9,Unknown,2016,11,November,9,Wednesday,15,6.0,NOMA → Downtown
+2016-11-09 17:31:00,2016-11-09 18:03:00,Business,Downtown,Sunnyside,6.2,Unknown,2016,11,November,9,Wednesday,17,32.0,Downtown → Sunnyside
+2016-11-09 18:09:00,2016-11-09 18:14:00,Business,Sunnyside,Ingleside,0.7,Unknown,2016,11,November,9,Wednesday,18,5.0,Sunnyside → Ingleside
+2016-11-09 18:21:00,2016-11-09 18:35:00,Business,Ingleside,Potrero Flats,5.5,Meeting,2016,11,November,9,Wednesday,18,14.0,Ingleside → Potrero Flats
+2016-11-09 18:40:00,2016-11-09 19:17:00,Business,San Francisco,Oakland,12.7,Customer Visit,2016,11,November,9,Wednesday,18,37.0,San Francisco → Oakland
+2016-11-09 20:52:00,2016-11-09 21:02:00,Business,Oakland,Berkeley,2.6,Unknown,2016,11,November,9,Wednesday,20,10.0,Oakland → Berkeley
+2016-11-09 21:56:00,2016-11-09 22:02:00,Business,Central,Central,1.1,Unknown,2016,11,November,9,Wednesday,21,6.0,Central → Central
+2016-11-10 09:46:00,2016-11-10 10:15:00,Business,Berkeley,San Francisco,12.6,Temporary Site,2016,11,November,10,Thursday,9,29.0,Berkeley → San Francisco
+2016-11-10 10:20:00,2016-11-10 10:31:00,Business,Tenderloin,SOMISSPO,1.2,Unknown,2016,11,November,10,Thursday,10,11.0,Tenderloin → SOMISSPO
+2016-11-10 14:57:00,2016-11-10 15:07:00,Business,SOMISSPO,Tenderloin,1.1,Unknown,2016,11,November,10,Thursday,14,10.0,SOMISSPO → Tenderloin
+2016-11-10 15:17:00,2016-11-10 15:22:00,Business,San Francisco,Oakland,9.9,Temporary Site,2016,11,November,10,Thursday,15,5.0,San Francisco → Oakland
+2016-11-10 15:30:00,2016-11-10 15:53:00,Business,Oakland,Berkeley,6.0,Meeting,2016,11,November,10,Thursday,15,23.0,Oakland → Berkeley
+2016-11-10 19:18:00,2016-11-10 19:21:00,Business,West Berkeley,Central,0.8,Unknown,2016,11,November,10,Thursday,19,3.0,West Berkeley → Central
+2016-11-11 09:35:00,2016-11-11 10:23:00,Business,Berkeley,Menlo Park,45.9,Customer Visit,2016,11,November,11,Friday,9,48.0,Berkeley → Menlo Park
+2016-11-11 12:58:00,2016-11-11 13:13:00,Business,Menlo Park,Palo Alto,4.0,Unknown,2016,11,November,11,Friday,12,15.0,Menlo Park → Palo Alto
+2016-11-11 14:20:00,2016-11-11 14:32:00,Business,Palo Alto,Menlo Park,2.5,Unknown,2016,11,November,11,Friday,14,12.0,Palo Alto → Menlo Park
+2016-11-11 14:39:00,2016-11-11 15:46:00,Business,Menlo Park,Berkeley,36.6,Customer Visit,2016,11,November,11,Friday,14,67.0,Menlo Park → Berkeley
+2016-11-11 18:30:00,2016-11-11 18:43:00,Business,Central,College Avenue,2.9,Unknown,2016,11,November,11,Friday,18,13.0,Central → College Avenue
+2016-11-11 21:08:00,2016-11-11 21:18:00,Business,College Avenue,Central,2.6,Unknown,2016,11,November,11,Friday,21,10.0,College Avenue → Central
+2016-11-12 10:32:00,2016-11-12 10:52:00,Business,Central,South,2.3,Unknown,2016,11,November,12,Saturday,10,20.0,Central → South
+2016-11-12 10:55:00,2016-11-12 11:25:00,Business,South,Downtown,6.4,Unknown,2016,11,November,12,Saturday,10,30.0,South → Downtown
+2016-11-12 13:07:00,2016-11-12 13:15:00,Business,Downtown,Central,1.4,Unknown,2016,11,November,12,Saturday,13,8.0,Downtown → Central
+2016-11-12 13:46:00,2016-11-12 13:50:00,Business,Central,West Berkeley,0.6,Unknown,2016,11,November,12,Saturday,13,4.0,Central → West Berkeley
+2016-11-12 14:22:00,2016-11-12 14:53:00,Business,West Berkeley,South,5.9,Meeting,2016,11,November,12,Saturday,14,31.0,West Berkeley → South
+2016-11-12 15:14:00,2016-11-12 15:21:00,Business,South,Southwest Berkeley,0.8,Unknown,2016,11,November,12,Saturday,15,7.0,South → Southwest Berkeley
+2016-11-12 15:25:00,2016-11-12 15:36:00,Business,Berkeley,Emeryville,1.3,Unknown,2016,11,November,12,Saturday,15,11.0,Berkeley → Emeryville
+2016-11-12 15:40:00,2016-11-12 15:59:00,Business,Emeryville,Berkeley,3.7,Errand/Supplies,2016,11,November,12,Saturday,15,19.0,Emeryville → Berkeley
+2016-12-01 07:44:00,2016-12-01 07:59:00,Business,Cary,Cary,5.5,Meeting,2016,12,December,1,Thursday,7,15.0,Cary → Cary
+2016-12-01 08:37:00,2016-12-01 08:53:00,Business,Cary,Cary,5.5,Errand/Supplies,2016,12,December,1,Thursday,8,16.0,Cary → Cary
+2016-12-01 18:00:00,2016-12-01 18:12:00,Business,Cary,Morrisville,2.9,Meal/Entertain,2016,12,December,1,Thursday,18,12.0,Cary → Morrisville
+2016-12-01 20:36:00,2016-12-01 20:46:00,Business,Morrisville,Cary,2.9,Customer Visit,2016,12,December,1,Thursday,20,10.0,Morrisville → Cary
+2016-12-02 12:12:00,2016-12-02 12:23:00,Business,Cary,Apex,5.1,Meal/Entertain,2016,12,December,2,Friday,12,11.0,Cary → Apex
+2016-12-02 13:07:00,2016-12-02 13:22:00,Business,Apex,Cary,5.3,Customer Visit,2016,12,December,2,Friday,13,15.0,Apex → Cary
+2016-12-02 20:41:00,2016-12-02 20:48:00,Business,Cary,Morrisville,3.3,Meal/Entertain,2016,12,December,2,Friday,20,7.0,Cary → Morrisville
+2016-12-02 22:59:00,2016-12-02 23:07:00,Business,Morrisville,Cary,3.0,Customer Visit,2016,12,December,2,Friday,22,8.0,Morrisville → Cary
+2016-12-03 18:35:00,2016-12-03 18:56:00,Business,Cary,Wake Co.,6.6,Errand/Supplies,2016,12,December,3,Saturday,18,21.0,Cary → Wake Co.
+2016-12-03 19:08:00,2016-12-03 19:15:00,Business,Wake Co.,Morrisville,1.8,Unknown,2016,12,December,3,Saturday,19,7.0,Wake Co. → Morrisville
+2016-12-03 20:31:00,2016-12-03 20:41:00,Business,Morrisville,Cary,3.0,Customer Visit,2016,12,December,3,Saturday,20,10.0,Morrisville → Cary
+2016-12-04 18:56:00,2016-12-04 19:03:00,Business,Cary,Morrisville,2.9,Meal/Entertain,2016,12,December,4,Sunday,18,7.0,Cary → Morrisville
+2016-12-04 20:23:00,2016-12-04 20:34:00,Business,Morrisville,Cary,3.4,Customer Visit,2016,12,December,4,Sunday,20,11.0,Morrisville → Cary
+2016-12-05 18:04:00,2016-12-05 18:17:00,Business,Cary,Cary,4.1,Unknown,2016,12,December,5,Monday,18,13.0,Cary → Cary
+2016-12-05 19:22:00,2016-12-05 19:37:00,Business,Cary,Cary,3.8,Meal/Entertain,2016,12,December,5,Monday,19,15.0,Cary → Cary
+2016-12-07 12:03:00,2016-12-07 12:32:00,Business,Cary,Cary,6.6,Meeting,2016,12,December,7,Wednesday,12,29.0,Cary → Cary
+2016-12-07 12:35:00,2016-12-07 12:46:00,Business,Cary,Cary,4.0,Meeting,2016,12,December,7,Wednesday,12,11.0,Cary → Cary
+2016-12-07 19:53:00,2016-12-07 20:13:00,Business,Cary,Cary,7.0,Customer Visit,2016,12,December,7,Wednesday,19,20.0,Cary → Cary
+2016-12-07 21:13:00,2016-12-07 21:50:00,Business,Cary,Cary,6.9,Meal/Entertain,2016,12,December,7,Wednesday,21,37.0,Cary → Cary
+2016-12-08 14:19:00,2016-12-08 14:32:00,Business,Cary,Cary,3.4,Errand/Supplies,2016,12,December,8,Thursday,14,13.0,Cary → Cary
+2016-12-08 14:53:00,2016-12-08 15:02:00,Business,Cary,Cary,3.4,Errand/Supplies,2016,12,December,8,Thursday,14,9.0,Cary → Cary
+2016-12-08 19:22:00,2016-12-08 19:27:00,Business,Cary,Cary,2.0,Meeting,2016,12,December,8,Thursday,19,5.0,Cary → Cary
+2016-12-08 21:26:00,2016-12-08 21:31:00,Business,Cary,Cary,2.0,Errand/Supplies,2016,12,December,8,Thursday,21,5.0,Cary → Cary
+2016-12-09 12:09:00,2016-12-09 12:24:00,Business,Cary,Apex,5.1,Errand/Supplies,2016,12,December,9,Friday,12,15.0,Cary → Apex
+2016-12-09 13:15:00,2016-12-09 13:43:00,Business,Apex,Cary,8.8,Temporary Site,2016,12,December,9,Friday,13,28.0,Apex → Cary
+2016-12-09 20:11:00,2016-12-09 20:34:00,Business,Cary,Cary,5.6,Meeting,2016,12,December,9,Friday,20,23.0,Cary → Cary
+2016-12-09 22:03:00,2016-12-09 22:57:00,Business,Cary,Cary,18.9,Customer Visit,2016,12,December,9,Friday,22,54.0,Cary → Cary
+2016-12-10 12:43:00,2016-12-10 13:16:00,Business,Cary,Fuquay-Varina,15.6,Meeting,2016,12,December,10,Saturday,12,33.0,Cary → Fuquay-Varina
+2016-12-10 14:42:00,2016-12-10 15:18:00,Business,Fuquay-Varina,Cary,15.6,Errand/Supplies,2016,12,December,10,Saturday,14,36.0,Fuquay-Varina → Cary
+2016-12-10 18:17:00,2016-12-10 18:27:00,Business,Cary,Morrisville,3.0,Meal/Entertain,2016,12,December,10,Saturday,18,10.0,Cary → Morrisville
+2016-12-10 22:09:00,2016-12-10 22:21:00,Business,Morrisville,Cary,3.1,Customer Visit,2016,12,December,10,Saturday,22,12.0,Morrisville → Cary
+2016-12-11 16:06:00,2016-12-11 16:16:00,Business,Cary,Morrisville,3.0,Meal/Entertain,2016,12,December,11,Sunday,16,10.0,Cary → Morrisville
+2016-12-11 19:05:00,2016-12-11 19:15:00,Business,Morrisville,Cary,4.8,Errand/Supplies,2016,12,December,11,Sunday,19,10.0,Morrisville → Cary
+2016-12-11 21:48:00,2016-12-11 21:56:00,Business,Cary,Cary,2.1,Errand/Supplies,2016,12,December,11,Sunday,21,8.0,Cary → Cary
+2016-12-12 13:22:00,2016-12-12 13:32:00,Business,Cary,Cary,3.1,Errand/Supplies,2016,12,December,12,Monday,13,10.0,Cary → Cary
+2016-12-12 13:36:00,2016-12-12 13:51:00,Business,Cary,Apex,4.4,Meal/Entertain,2016,12,December,12,Monday,13,15.0,Cary → Apex
+2016-12-12 14:26:00,2016-12-12 14:39:00,Business,Apex,Cary,4.7,Customer Visit,2016,12,December,12,Monday,14,13.0,Apex → Cary
+2016-12-12 17:51:00,2016-12-12 18:01:00,Business,Cary,Morrisville,3.0,Meal/Entertain,2016,12,December,12,Monday,17,10.0,Cary → Morrisville
+2016-12-12 20:48:00,2016-12-12 20:57:00,Business,Morrisville,Cary,3.0,Customer Visit,2016,12,December,12,Monday,20,9.0,Morrisville → Cary
